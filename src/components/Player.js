@@ -80,27 +80,27 @@ function Player(props) {
         <PlayerFooter>
           <ul className="list list--footer">
             <li>
-              <a href="#" className="list__link">
+              <span className="list__link" aria-hidden="true">
                 <i className="fa fa-heart-o"></i>
-              </a>
+              </span>
             </li>
 
             <li>
-              <a href="#" className="list__link">
+              <span className="list__link" aria-hidden="true">
                 <i className="fa fa-random"></i>
-              </a>
+              </span>
             </li>
 
             <li>
-              <a href="#" className="list__link">
+              <span className="list__link" aria-hidden="true">
                 <i className="fa fa-undo"></i>
-              </a>
+              </span>
             </li>
 
             <li>
-              <a href="#" className="list__link">
+              <span className="list__link" aria-hidden="true">
                 <i className="fa fa-ellipsis-h"></i>
-              </a>
+              </span>
             </li>
           </ul>
         </PlayerFooter>

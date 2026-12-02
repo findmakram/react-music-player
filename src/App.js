@@ -4,7 +4,7 @@ import Player from './components/Player';
 import songsData from './data/songsData';
 
 const App = () => {
-  const [songs, setSongs] = useState(songsData);
+  const [songs] = useState(songsData);
   const [currentSongIndex, setCurrentSongIndex] = useState(0);
   const [nextSongIndex, setNextSongIndex] = useState(currentSongIndex + 1);
 
