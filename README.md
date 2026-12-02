@@ -11,6 +11,7 @@ A music player web app built with React and styled-components. It plays a bundle
 - Play and pause the current track
 - Skip forward and back through the playlist
 - Album art, song title and artist for the current track
+- "Upcoming Song" preview of the next track
 - Icons from Font Awesome
 
 ## Tech stack
