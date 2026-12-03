@@ -63,6 +63,6 @@ This music player web app is open source and available under the [MIT License](L
 
 ## Contact
 
-For any inquiries or questions, please contact the project owner at [alchemist@sleepingpharaoh.com](mailto:alchemist@sleepingpharaoh.com).
+For any inquiries or questions, please contact the project owner at [me@findmak.com](mailto:me@findmak.com).
 
 Thank you for your interest in the Music Player Web App with ReactJS tutorial!
